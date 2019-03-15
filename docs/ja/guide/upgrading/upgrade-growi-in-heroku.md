@@ -1,3 +1,5 @@
+# Heroku 上の GROWI のアップグレード
+
 ## Heroku CLI のインストール
 
 [公式ページ](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)を参考にHeroku CLIをインストールしてください。
@@ -37,15 +39,7 @@ $ git pull origin --tags
 $ git checkout -b growi-vX.X.X refs/tags/vX.X.X
 ```
 
-作成したブランチをherokuのmasterにpushします。
+作成したブランチをherokuのmasterにpushします。これにより、Heroku上でbuildとdeployが行われエラー等がでなければアップグレード完了となります.
 ```
 $ git push heroku growi-vX.X.X:master
 ```
-
-
-
-
-
-
-
-
