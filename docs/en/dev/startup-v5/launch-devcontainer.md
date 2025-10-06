@@ -62,3 +62,5 @@ sh: 1: /scripts/wslServer.sh: not found
 1. Uninstall VSCode
 1. Delete `C:\Users\${YourAccount}\.vscode`
 1. Reinstall VSCode
+
+<!-- Auto-update: 2025-10-06T14:09:50.759836 -->
