@@ -62,3 +62,5 @@ If successful, you will see the words "Successfully registered with the proxy! P
     See [Error logs for connectivity test](/en/admin-guide/management-cookbook/slack-integration/#error-logs-for-connectivity-test)
 
   Once you are all set up, see [what you can do with a GROWI-bot](/en/admin-guide/management-cookbook/slack-integration/#check-the-connected-growi)
+
+<!-- Auto-update: 2025-10-10T02:18:32.258704 -->
